@@ -1,0 +1,1 @@
+export const DATABASE_URL = "mongodb+srv://sunny:sunny@mernapp.gqt5r.mongodb.net/";
